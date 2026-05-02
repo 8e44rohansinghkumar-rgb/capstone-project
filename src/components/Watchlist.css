@@ -1,0 +1,124 @@
+.watchlist-container {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.watchlist-header {
+  padding: 1.5rem 1.5rem 1rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.watchlist-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--text-color);
+}
+
+.watchlist-sort-controls {
+  display: flex;
+  padding: 0.75rem 1.5rem;
+  gap: 0.5rem;
+  background-color: rgba(0,0,0,0.02);
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme='dark'] .watchlist-sort-controls {
+  background-color: rgba(255,255,255,0.02);
+}
+
+.sort-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+
+.sort-btn:hover {
+  background-color: var(--border-color);
+  color: var(--text-color);
+}
+
+.sort-btn.active {
+  color: var(--primary-color);
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.watchlist-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.watchlist-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 0.25rem;
+}
+
+.watchlist-item:hover {
+  background-color: var(--bg-color);
+}
+
+.watchlist-item.selected {
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.item-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-symbol {
+  font-weight: 700;
+  color: var(--text-color);
+  font-size: 1rem;
+}
+
+.item-name {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.item-metrics {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.item-price {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.item-change {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.item-change.positive {
+  color: var(--success-color);
+}
+
+.item-change.negative {
+  color: var(--danger-color);
+}
